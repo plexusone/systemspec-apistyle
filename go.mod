@@ -7,7 +7,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/grokify/mogo v0.75.0
 	github.com/invopop/jsonschema v0.14.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/plexusone/assistantkit v0.15.0
 	github.com/plexusone/omniskill v0.12.1
 	github.com/plexusone/structured-evaluation v0.14.0
